@@ -1,161 +1,70 @@
 <div align="center">
 
-# 🚢 ship-together
+# ship-together
 
-### Connect. Hang Out. Build & Ship Together.
+**Find builders. Pick up a task. Ship real software together.**
 
-**A community where developers meet, collaborate, make friends, and turn ideas into real projects.**
-
-[![GitHub Organization](https://img.shields.io/badge/GitHub-ship--together-181717?style=for-the-badge&logo=github)](https://github.com/ship-together)
-[![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/NVYyr9ppD)
-[![Community](https://img.shields.io/badge/Community-Friends%20%26%20Builders-7c3aed?style=for-the-badge)](https://github.com/ship-together)
-[![Membership](https://img.shields.io/badge/Membership-Free%20%26%20Open-10b981?style=for-the-badge)](https://github.com/ship-together)
+[![GitHub Org](https://img.shields.io/badge/GitHub-ship--together-0f172a?style=for-the-badge&logo=github)](https://github.com/ship-together)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Server-10b981?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/NVYyr9ppD)
+[![App](https://img.shields.io/badge/Live%20Hub-ship--together--app-0f172a?style=for-the-badge)](https://ship-together-app.vercel.app/)
 
 </div>
 
 ---
 
-## 🌍 About ship-together
+## Why This Exists
 
-**ship-together** is an open developer community and collaborative building hub where developers connect, make friends, exchange ideas, review code, and build meaningful projects together.
+Solo building stalls out fast when you hit a wall or lose momentum. **ship-together** is a small, active circle of developers who pair up, trade feedback, and push projects across the finish line instead of letting repos rot.
 
-We believe building software should not be a lonely journey.
-
-Whether you're developing smart contracts, creating web and mobile applications, experimenting with AI, automating workflows, or exploring a weekend project, ship-together gives you a place to connect with people who share your passion for technology.
-
-Our goal is simple:
-
-**Meet people. Share ideas. Build together. Ship something real.**
+Whether you're writing smart contracts, shipping full-stack apps, experimenting with AI tools, or building mobile clients, you don't need years of experience to jump in—just a willingness to show up, write code, and help others unblock theirs.
 
 ---
 
-## 🎯 Who Is This Community For?
+## Active Spaces & Repos
 
-We welcome developers, creators, and curious builders from all backgrounds and experience levels.
-
-- **Developers Looking for Teammates:** Connect with people who enjoy collaboration, brainstorming, and building together.
-- **Students & Self-Taught Developers:** Learn by working on real projects, sharing knowledge, and contributing to open source.
-- **Indie Hackers & Startup Builders:** Find collaborators, explore ideas, and turn concepts into working products.
-- **Experienced Engineers:** Share expertise, review code, mentor others, and experiment with new technologies.
-- **Tech Enthusiasts:** Hang out, discuss technology, exchange ideas, and become part of a friendly builder community.
+- **[ship-together-app](https://github.com/ship-together/ship-together-app)** — The community feed, project showcase, and collaboration hub ([live demo](https://ship-together-app.vercel.app/)).
+- **[studious-fortnight](https://github.com/ship-together/studious-fortnight)** — Builder hub, project showcase, and collaborative workspace.
+- **[community-builds](https://github.com/ship-together/community-builds)** — Shared sandbox for member builds, experiments, and org invite requests.
 
 ---
 
-## 🛠️ What We Build
+## What Builders Work On
 
-We welcome projects across different technologies, ecosystems, and disciplines.
-
-| Category | Technologies & Focus Areas |
+| Track | Common Stack |
 |---|---|
-| 🔗 Web3 & Blockchain | Solidity, Rust, Smart Contracts, DeFi, dApps |
-| 💻 Web Development | React, Next.js, Node.js, Python, APIs |
-| 📱 Mobile Development | Flutter, React Native, Expo, Cross-Platform Apps |
-| 🤖 AI & Automation | AI Agents, Bots, Scripts, Workflow Automation |
-| 🎨 Product & Design | UI/UX, Prototyping, Product Development |
-| 🧪 Experimental Projects | Open Source, Developer Tools, Weekend Builds |
-
-You don't need to specialize in everything. Bring your skills, curiosity, and willingness to collaborate.
+| **Web3 & Smart Contracts** | Solidity, Rust, Foundry/Hardhat, dApps, DeFi tooling |
+| **Web & Full-Stack** | TypeScript, React, Next.js, Node.js, Python, APIs |
+| **Mobile** | React Native, Expo, Flutter |
+| **AI & Automation** | Agents, bots, scripts, developer utilities |
+| **UI & Product** | Interfaces, prototyping, product polish |
 
 ---
 
-## 🚀 Why Join ship-together?
+## How to Jump In
 
-### 🤝 Make Real Connections
-Meet developers beyond your usual network, make friends, find teammates, and build lasting connections.
-
-### ⚡ Build Real Projects
-Turn ideas into working applications, prototypes, open-source tools, and products with other builders.
-
-### 🧠 Learn Through Collaboration
-Exchange knowledge, review pull requests, debug problems, pair-program, and learn from different perspectives.
-
-### 🌱 Grow Your Developer Portfolio
-Contribute to collaborative repositories, build real-world experience, and showcase meaningful work.
-
-### 🆓 Open & Welcoming
-Free to join, open to different skill levels, and focused on curiosity, respect, and helping each other succeed.
+1. **Join the Discord** — Hop into [the server](https://discord.com/invite/NVYyr9ppD), drop a quick intro, and say what you're currently building or want to learn.
+2. **Request Org Access** — Open an invite request in [community-builds](https://github.com/ship-together/community-builds/issues/new?labels=invite-request&template=invitation.yml&title=Please+invite+me+to+the+ship-together+GitHub+Organization) with your GitHub handle if you want to collaborate directly on org repos.
+3. **Pick Something Small** — Grab an issue, test a feature, review a PR, or pitch a concrete build you actually want to finish.
 
 ---
 
-## 🚢 How to Join
+## How We Work
 
-Getting started is simple.
-
-**1. Explore the Organization**
-
-Follow our GitHub organization and explore our repositories.
-
-👉[![Explore GitHub Org](https://img.shields.io/badge/Explore%20GitHub-ship--together-181717?style=for-the-badge&logo=github)](https://github.com/ship-together)
-
-**2. Join the Discord Community**
-
-Hop into our Discord server to chat, introduce yourself, pitch ideas, and hop into voice/co-working sessions.
-
-👉 [![Join Discord Server](https://img.shields.io/badge/Join%20Discord-ship--together-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/NVYyr9ppD)
-
-**3. Request a GitHub Invitation**
-
-Open an issue titled `Invite Me` and include your GitHub username.
-
-Our organization team can review your request and send an invitation.
-
-**4. Introduce Yourself**
-
-Tell the community a little about yourself, what you build, and what technologies interest you.
-
-**5. Find Something to Build**
-
-Explore active projects, join discussions, pick up an issue, or pitch an idea.
-
-**6. Build & Ship Together**
-
-Collaborate, contribute, review code, and turn ideas into something real.
+- **Bias toward shipping:** Small working PRs and shipped prototypes beat endless planning threads.
+- **Constructive reviews:** Give feedback that helps people improve their code, not ego checks.
+- **Shared ownership:** If you start something or join a build, communicate clearly when you're active or stepping back.
 
 ---
 
-## 💡 How We Collaborate
+## Links
 
-Our community encourages:
-
-- Open-source contributions.
-- Collaborative project development.
-- Friendly code reviews.
-- Pair programming and debugging.
-- Idea sharing and brainstorming.
-- Learning through building.
-- Respectful discussions and constructive feedback.
-
-Everyone has something valuable to contribute.
-
----
-
-## 🔗 Quick Links
-
-| Resource | Link |
-|---|---|
-| 🏠 GitHub Organization | [ship-together](https://github.com/ship-together) |
-| 💬 Discord Server | [Join ship-together](https://discord.com/invite/NVYyr9ppD) |
-| 📂 Repositories | [Explore Projects](https://github.com/orgs/ship-together/repositories) |
-| 💬 Discussions | [Join Discussions](https://github.com/orgs/ship-together/discussions) |
-| 👥 Members | [Community Members](https://github.com/orgs/ship-together/people) |
-| 📩 Invitation | [Request to Join](https://github.com/ship-together/community-builds/issues/new?labels=invite-request&template=invitation.yml&title=Please+invite+me+to+the+ship-together+GitHub+Organization) |
-
----
-
-## ❤️ Our Philosophy
-
-We believe great things happen when people build together.
-
-You don't have to be an expert to contribute. You don't need a perfect idea to get started. You just need curiosity, creativity, and a willingness to collaborate.
-
-Whether you're here to make friends, learn something new, find a teammate, or launch your next big project, there's a place for you here.
+- **Org:** [github.com/ship-together](https://github.com/ship-together)
+- **Web App:** [ship-together-app.vercel.app](https://ship-together-app.vercel.app/)
+- **Discord:** [discord.com/invite/NVYyr9ppD](https://discord.com/invite/NVYyr9ppD)
+- **Discussions:** [github.com/orgs/ship-together/discussions](https://github.com/orgs/ship-together/discussions)
 
 <div align="center">
 
-### 🚢 Don't just build alone. Ship together.
-
-**Connect. Collaborate. Create. Ship.**
-
-*Made for builders, by builders.*
+**Don't build in silence. Ship together.**
 
 </div>
