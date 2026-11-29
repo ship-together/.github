@@ -1,5 +1,4 @@
-# ship-together
-
+![ship-together banner](https://raw.githubusercontent.com/ship-together/.github/main/assets/banner.jpg)
 A small group of developers building things together and trying not to leave half-finished repos sitting around.
 
 If you're working on web apps, mobile, smart contracts, bots, scripts, or random experiments and want a place to trade feedback, pair up, or actually finish something, come hang out.
