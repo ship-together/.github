@@ -1,4 +1,4 @@
-![ship-together banner](./banner.png)
+![ShipTogether Global Community Banner](./ShipTogether%20Global%20Community%20Banner.png)
 A small group of developers building things together and trying not to leave half-finished repos sitting around.
 
 If you're working on web apps, mobile, smart contracts, bots, scripts, or random experiments and want a place to trade feedback, pair up, or actually finish something, come hang out.
